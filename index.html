@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>API Rodri :)</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <H1>¿Que entendi que era o hace una api?</H1>
+    <details>
+        <summary><b>¿Que es API</b></summary>
+        <p>Aplication Programing Interface, basicamente sirve para que una aplicacion use las funciones de otra sin tener que programarlas desde cero. API ayuda a que programas se comuniquen entre si para el uso de servicios externos.</p>
+    </details><br>
+
+    <details>
+        <summary><b>Ejemplo para entenderlo mejor</b></summary>
+        <p>Imagina que estás en tu casa y tienes ganas de comer pupusas pero no tienes los ingredientes ni quieres prepararlas. Entonces llamas a niña Mari para que haga el pedido a la pupusería. En este caso tú eres el cliente que haces la solicitud, la pupusería es el servidor porque prepara y entrega las pupusas y niña Mari es la API porque recibe tu pedido, se lo comunica a la pupusería y luego te entrega la respuesta que serian las pupusas.</p>
+
+        para hacerlo mas facil, todo equivale a:
+
+        <ul>
+            <li>Cliente = Tú</li>
+            <li>API = niña Mari</li>
+            <li>Servidor = La pupusería</li>
+            <li>Solicitud (request) = El pedido de las pupusas</li>
+            <li>Respuesta (response) = Las pupusas que recibes</li>
+        </ul>
+    </details><br>
+
+    <details>
+        <summary><b>Conceptos clave</b></summary>
+
+        <ul>
+            <li>Json</li>
+            <p>Json es el formato mas comun para enviar y resivir datos en las APIs, es como una ficha con datos organizados.</p>
+
+            <li>Fetch</li>
+            <p>es una funcion de JS que permite hacer las peticiones a la API, como mandarlo a buscar.</p>
+
+            <li>async</li>
+            <p>se usa para indicar que la funcion va a trabajar con operaciones asincronas, o sea en segundo plano.</p>
+
+            <li>await</li>
+            <p>hace que JS espere el resultado de una promesa antes de continuar para poder completar la solicitud.</p>
+        </ul>
+    </details><br>
+
+    <h1>Ejemplo practico con michis</h1>
+    <p>Ahora mi gato chancleto esta perdido, como no encuentro a chancleto la API me va a enseñar fotos de gatos para ver si aparece por ahi.</p>
+
+    <button id="botonGato">Buscar a chancleto</button>
+    <img id="gatoFoto" width="250px">
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>

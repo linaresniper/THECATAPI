@@ -1,0 +1,117 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    background: #f5f3ee;
+    color: #2c2c2a;
+    padding: 2rem 1.5rem;
+    max-width: 720px;
+    margin: 0 auto;
+    line-height: 1.7;
+}
+
+h1 {
+    font-size: 1.6rem;
+    font-weight: 500;
+    color: #3c3489;
+    margin-bottom: 1.25rem;
+}
+
+
+details {
+    background: #fff;
+    border: 0.5px solid #d3d1c7;
+    border-left: 3px solid #7f77dd;
+    border-radius: 0 8px 8px 0;
+    margin-bottom: 0.75rem;
+    overflow: hidden;
+    transition: box-shadow 0.2s;
+}
+
+details[open] {
+    box-shadow: 0 2px 8px rgba(127, 119, 221, 0.1);
+}
+
+
+summary {
+    padding: 0.85rem 1.1rem;
+    cursor: pointer;
+    font-weight: 500;
+    color: #534ab7;
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    user-select: none;
+}
+
+summary::before {
+    content: '▸';
+    font-size: 0.75rem;
+    color: #afa9ec;
+}
+
+
+details[open] summary::before {
+    transform: rotate(90deg);
+}
+
+
+summary:hover {
+    background: #eeedfe;
+}
+
+details p,
+details ul {
+    padding: 0.75rem 1.1rem 1rem;
+    font-size: 0.95rem;
+    color: #444441;
+}
+
+details ul {
+    padding-left: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+details li {
+    margin-bottom: 0.2rem;
+}
+
+details li b {
+    color: #534ab7;
+}
+
+
+#botonGato {
+    display: inline-block;
+    margin: 1rem 0;
+    padding: 0.6rem 1.4rem;
+    background: #7f77dd;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+#botonGato:hover {
+    background: #534ab7;
+}
+
+#botonGato:active {
+    transform: scale(0.97);
+}
+
+#gatoFoto {
+    display: block;
+    margin-top: 1rem;
+    border-radius: 12px;
+    border: 0.5px solid #d3d1c7;
+}
